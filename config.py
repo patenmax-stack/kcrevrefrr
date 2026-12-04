@@ -5,7 +5,7 @@ load_dotenv()
 
 BOT_TOKEN = "9243330644:AAHpCbPOcug8lMPvMkZXZE4jsGp_QDtMfQw"
 ADMIN_IDS_RAW = "787256363"
-DB_PATH = os.getenv("DB_PATH, "shop.db")
+DB_PATH = os.getenv("DB_PATH", "shop.db")
 
 ADMIN_IDS: set[int] = set()
 for item in ADMIN_IDS_RAW.split(","):
