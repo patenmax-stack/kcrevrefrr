@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
+BOT_TOKEN = 9243330644:AAHpCbPOcug8lMPvMkZXZE4jsGp_QDtMfQw
 ADMIN_IDS_RAW = os.getenv("ADMIN_IDS", "").strip()
 DB_PATH = os.getenv("DB_PATH", "shop.db")
 
